@@ -26,4 +26,4 @@ https://docs.github.com/github/building-a-strong-community/configuring-issue-tem
 
 ## For Discussions
 
-Click [Let's Discuss](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/discussions)
+**Click [Let's Discuss](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/discussions)**
