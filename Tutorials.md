@@ -1,0 +1,49 @@
+# Tutorials
+
+Welcome to the Tutorials section of the **Arduino Explorer: 30 Days, 30 Sensors** project!  
+Here, you’ll find step-by-step guides and example projects for each sensor featured in the challenge.
+
+## 📚 Available Tutorials
+
+| Day  | Sensor                | Description                               | Link                      |
+|-------|-----------------------|-------------------------------------------|---------------------------|
+| Day 1 | IR Obstacle Sensor    | Detect objects using infrared light.      | [Day 1 Tutorial](./Day01_IR_Sensor.md)  |
+| Day 2 | LDR (Light Sensor)    | Measure ambient light intensity.          | Coming soon               |
+| Day 3 | Ultrasonic Sensor     | Measure distance using ultrasonic waves. | Coming soon               |
+| Day 4 | Temperature Sensor    | Read temperature data from sensor.        | Coming soon               |
+| ...   | ...                   | ...                                       | ...                       |
+
+
+## Learning Resources
+
+- [Official Arduino Documentation](https://www.arduino.cc/en/Guide)  
+- [Arduino Nano Datasheet](https://content.arduino.cc/assets/Nano-v3.0.pdf)  
+- [Beginner’s Guide to Arduino Sensors](https://www.arduino.cc/en/Tutorial/HomePage)  
+- [Fritzing for Circuit Diagrams](http://fritzing.org/home/)  
+
+---
+
+## 🛠 How to Use These Tutorials
+
+1. Select the tutorial for the sensor you want to learn about.
+2. Follow the wiring instructions carefully.
+3. Upload the provided Arduino code to your board.
+4. Experiment and modify the code to understand how it works.
+5. Use the serial monitor or LEDs to observe sensor behavior.
+
+## 📈 Why Follow This Challenge?
+
+- Build hands-on skills with Arduino and electronics.
+- Learn one sensor each day to keep progress manageable.
+- Create a portfolio of practical projects.
+- Gain confidence for more complex hardware projects.
+
+---
+
+Stay tuned! New tutorials will be added regularly as we progress through the 30-day challenge.
+
+Feel free to suggest topics or share your own tutorials in the Discussions section.
+
+---
+
+Happy coding and building! 🚀
