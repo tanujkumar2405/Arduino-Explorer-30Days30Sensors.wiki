@@ -7,7 +7,7 @@ Here, you’ll find step-by-step guides and example projects for each sensor fea
 
 | Day  | Sensor                | Description                               | Link                      |
 |-------|-----------------------|-------------------------------------------|---------------------------|
-| Day 1 | IR Obstacle Sensor    | Detect objects using infrared light.      | [Day 1 Tutorial](./Day01_IR_Sensor.md)  |
+| Day 1 | IR Obstacle Sensor    | Detect objects using infrared light.      | [Day 1 Tutorial](./Day01_IR_Sensor)  |
 | Day 2 | LDR (Light Sensor)    | Measure ambient light intensity.          | Coming soon               |
 | Day 3 | Ultrasonic Sensor     | Measure distance using ultrasonic waves. | Coming soon               |
 | Day 4 | Temperature Sensor    | Read temperature data from sensor.        | Coming soon               |
