@@ -23,3 +23,7 @@ To get started, comment below with an introduction of yourself and tell us about
 For more details, see GitHub’s official documentation:  
 https://docs.github.com/github/building-a-strong-community/configuring-issue-templates-for-your-repository#configuring-the-template-chooser
 -->
+
+## For Discussions
+
+Click [Let's Discuss](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/discussions)
