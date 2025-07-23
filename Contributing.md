@@ -10,7 +10,7 @@ Your help is valuable to improve the tutorials, code, documentation, and overall
 ### 1. Reporting Issues
 
 - Found a bug, typo, or something unclear?  
-- Use the [GitHub Issues](https://github.com/tanujkumar2405/YourRepoName/issues) page to report it.  
+- Use the [GitHub Issues](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/issues) page to report it.  
 - Please provide clear details and steps to reproduce the issue.
 
 ### 2. Suggesting Features or Improvements
