@@ -192,9 +192,9 @@ Day01_IR_Sensor/
 
 If you enjoyed this, give it a ⭐ on GitHub and connect with me!
 
-    GitHub: https://github.com/tanujkumar2405
+    GitHub: @[tanujkumar2405](https://github.com/tanujkumar2405)
 
-    LinkedIn: https://www.linkedin.com/in/tanuj-kumar-cybersecurity
+    LinkedIn: @[tanuj-kumar-cybersecurity](https://www.linkedin.com/in/tanuj-kumar-cybersecurity)
 
     📬 Want the full 30 Days Guide? Ask in Discussions or DM me!
 
@@ -204,7 +204,7 @@ If you enjoyed this, give it a ⭐ on GitHub and connect with me!
 
 ## OPTIONAL:
 
-if you didn't have proper hardware tools and setup you can also use **https://tinkercad.com** 
+if you didn't have proper hardware tools and setup you can also use [Tinkercad](https://tinkercad.com) 
 
 
 ---
@@ -224,7 +224,7 @@ If you have any questions, suggestions, or improvements, feel free to connect wi
 
 - 📧 Email: tanujkuamr2405@gmail.com
 - 💬 LinkedIn: https://www.linkedin.com/in/tanuj-kumar-cybersecurity
-- 📁 GitHub Issues: [Open an issue](https://github.com/your-username/Day01_IR_Sensor/issues)
+- 📁 GitHub Issues: [Open an issue](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/issues)
 
 I'm happy to help and open to collaboration!
 Feel free to open a new issue in the repo if you have questions or want to contribute!
