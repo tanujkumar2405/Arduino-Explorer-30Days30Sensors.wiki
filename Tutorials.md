@@ -8,7 +8,7 @@ Here, you’ll find step-by-step guides and example projects for each sensor fea
 | Day  | Sensor                | Description                               | Link                      |
 |-------|-----------------------|-------------------------------------------|---------------------------|
 | Day 1 | IR Obstacle Sensor    | Detect objects using infrared light.      | [Day 1 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day01_IR_Sensor)  |
-| Day 2 | LDR (Light Sensor)    | Measure ambient light intensity.          | [Day 2 Tutorial()   |
+| Day 2 | LDR (Light Sensor)    | Measure ambient light intensity.          | [Day 2 Tutorial(https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day02_LDR_Sensor)   |
 | Day 3 | Ultrasonic Sensor     | Measure distance using ultrasonic waves. | Coming soon               |
 | Day 4 | Temperature Sensor    | Read temperature data from sensor.        | Coming soon               |
 | ...   | ...                   | ...                                       | ...                       |
