@@ -2,16 +2,18 @@
 
 This roadmap outlines the planned milestones and features for the **Arduino Explorer: 30 Days, 30 Sensors** project.
 
-## 🚀 Upcoming Milestones
+## 🚀 Milestones
 
 | Day  | Sensor/Topic              | Status       | Notes                                           |
 |------|---------------------------|--------------|------------------------------------------------|
 | Day 1 | IR Obstacle Sensor        | ✅ Completed | Basic obstacle detection with LED              |
 | Day 2 | LDR (Light Sensor)        | ✅ Completed | Measure ambient light intensity                |
-| Day 3 | Ultrasonic Distance       | ✅ Completed | Distance measurement with HC-SR04              |
-| Day 4 | DHT11 Temp & Humidity     | ✅ Completed | Read temperature and humidity values           |
-| Day 5 | Sound Sensor (KY-038)     | 🔄 In Progress | Detect sound/vibration levels                  |
-| Day 6 | Flame Sensor              | ⏳ Planned   | Detect presence of fire/flame using IR         |
+| Day 3 | DHT11 Temp & Humidity       | ✅ Completed | Read temperature and humidity values             |
+| Day 4 | Ultrasonic Distance     | ✅ Completed | Distance measurement with HC-SR04            |
+| Day 5 | PIR Motion Sensor     | ✅ Completed | Detect sound/vibration levels                |
+| Day 6 | Sound Sensor     | 🔄 In Progress | Detect sound/vibration levels                |
+| Day 7 | Gas Sensor MQ2              | ⏳ Planned   | Smoke and gas leakage detection         |
+| Day 8 | Tilt Sensor             | ⏳ Planned   | Detect Orientation change         |
 | ...  | ...                        | ...          | ...                                            |
 | Day 30 | Final Project Review     | ⏳ Planned   | Integration, summary, and showcase             |
 
