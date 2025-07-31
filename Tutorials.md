@@ -11,12 +11,14 @@ Here, you’ll find step-by-step guides and example projects for each sensor fea
 | Day 2 | LDR (Light Sensor)    | Measure ambient light intensity.          | [Day 2 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day02_LDR_Sensor)   |
 | Day 3 | DHT11 Temperature & Humidity Sensor | Read temperature and humidity data.        | [Day 3 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day03_DHT11_Sensor) |
 | Day 4 | Ultrasonic Sensor     | Measure distance using ultrasonic waves. | [Day 4 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day04_Ultrasonic_Sensor) |
+| Day 5 | PIR Motion Sensor     | Detects motion using infrared radiation. | [Day 5 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day05_PIR_Motion_Sensor) |
 | ...   | ...                   | ...                                       | ...                       |
 
 ## Learning Resources
 
 - [Official Arduino Documentation](https://www.arduino.cc/en/Guide)  
-- [Arduino Nano Datasheet](https://content.arduino.cc/assets/Nano-v3.0.pdf)  
+- [Arduino Nano Datasheet](https://content.arduino.cc/assets/Nano-v3.0.pdf) 
+- [Arduino UNO Datasheet](https://docs.arduino.cc/hardware/uno-rev3/)   
 - [Beginner’s Guide to Arduino Sensors](https://www.arduino.cc/en/Tutorial/HomePage)  
 - [Fritzing for Circuit Diagrams](http://fritzing.org/home/)  
 
