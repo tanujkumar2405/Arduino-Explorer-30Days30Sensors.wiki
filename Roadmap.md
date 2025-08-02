@@ -12,8 +12,8 @@ This roadmap outlines the planned milestones and features for the **Arduino Expl
 | Day 4 | Ultrasonic Distance     | ✅ Completed | Distance measurement with HC-SR04            |
 | Day 5 | PIR Motion Sensor     | ✅ Completed | Detect sound/vibration levels                |
 | Day 6 | Sound Sensor     | ✅ Completed | Detect sound/vibration levels                |
-| Day 7 | Gas Sensor MQ2              | 🔄 In Progress   | Smoke and gas leakage detection         |
-| Day 8 | Tilt Sensor             | ⏳ Planned   | Detect Orientation change         |
+| Day 7 | Gas Sensor MQ2              | ✅ Completed   | Smoke and gas leakage detection         |
+| Day 8 | Tilt Sensor             | 🔄 In Progress   | Detect Orientation change         |
 | Day 9 | Soil Moisture Sensor             | ⏳ Planned   | For smart irrigation         |
 | Day 10 | Flame Sensor             | ⏳ Planned   | Fire detection         |
 | ...  | ...                        | ...          | ...                                            |
