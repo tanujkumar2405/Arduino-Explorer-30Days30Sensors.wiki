@@ -14,6 +14,8 @@ Here, you’ll find step-by-step guides and example projects for each sensor fea
 | Day 5 | PIR Motion Sensor     | Detects motion using infrared radiation. | [Day 5 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day05_PIR_Motion_Sensor) |
 | Day 6 | Sound Sensor    | Sound-activated module      | [Day 6 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day06_Sound_Sensor)  |
 | Day 7 | MQ2 Gas Sensor    | Detects smoke and gases      | [Day 7 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day07_Gas_Sensor_MQ2)  |
+| Day 8 | Tilt Sensor    | Detects the angle or inclination      | [Day 8 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day08_Tilt_Sensor)  |
+| Day 9 | Soil Moisture Sensor    | Detects Moisture in Soil    | [Day 9 Tutorial](https://github.com/tanujkumar2405/Arduino-Explorer-30Days30Sensors/tree/main/Day09_Soil_Moisture_Sensor)  |
 | ...   | ...                   | ...                                       | ...                       |
 
 ## Learning Resources
